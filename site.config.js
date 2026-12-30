@@ -11,8 +11,8 @@ window.CI_CONFIG = Object.freeze({
   },
   fundraising: { targetINR: 10000000, raisedINR: 0 },
   social: {
-    linkedin: '', // Add verified official LinkedIn profile.
-    instagram: '', // Add verified official Instagram profile.
+    linkedin: 'https://www.linkedin.com/company/consecuencia-intelligence',
+    instagram: 'https://www.instagram.com/consecuencia.intelligence/',
   },
   team: [{
     name: 'Aniruddh Alexander Kumar', role: 'Founder and CEO',
